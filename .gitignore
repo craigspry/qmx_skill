@@ -1,0 +1,4 @@
+# Machine-specific Codex rules and helpers
+.codex/
+__pycache__/
+*.pyc
