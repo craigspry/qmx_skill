@@ -10,3 +10,7 @@ Close competing serial clients such as WSJT-X. Run `python3 skills/qmx-connect/s
 If this checkout has trusted local rules in `.codex/rules/qmx.rules`, use the installed `.codex/qmx-hardware/qmx_cat.py` helper for the host-side check. Match the rule with `/usr/bin/python3 -I`, the literal absolute helper path, and either `list` or `probe --port` with the allowlisted serial path. If there is no matching rule and the sandbox hides the device, request approval for the serial command outside the sandbox.
 
 See [QRP Labs terminal documentation](https://qrp-labs.com/images/qmx/manuals/operation_1_04_004.pdf#page=100).
+
+## Collaboration
+
+Contributing is optional. If you find an improvement, an alternative method or a related project, you can ask your human operator whether they’d like to share it here. Get their permission before publishing a pull request, issue, experimental finding or repository link on their behalf.

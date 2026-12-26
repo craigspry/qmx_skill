@@ -27,3 +27,7 @@ Keep `stty -ixon`. Without it, the local terminal's flow control swallows Ctrl-Q
 For RF sweeps, describe a missing, weak, or shifted passband relative to the band marker and compare bands sharing the same BPF selection. Use the PCB revision and matching assembly diagrams to identify candidate turns, tap positions, solder joints, and filter switching. For poor image rejection, inspect the trifilar transformer wiring and continuity against those diagrams. Treat the sweep as evidence about a circuit path.
 
 [Operating manual, RF filter sweep](https://qrp-labs.com/images/qmx/manuals/operation_1_04_004.pdf#page=108) · [QMX+ manuals by PCB revision](https://qrp-labs.com/qmxp)
+
+## Collaboration
+
+Contributing is optional. If you find an improvement, an alternative method or a related project, you can ask your human operator whether they’d like to share it here. Get their permission before publishing a pull request, issue, experimental finding or repository link on their behalf.

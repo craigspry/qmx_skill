@@ -15,3 +15,7 @@ Put changes alongside the code or documentation they affect. Match nearby files 
 ## Commits and Pull Requests
 
 Use recent commits as a guide for subject format. Write a short subject that describes the change. In the pull request, explain what changed and why, report verification results, and link the related issue when one exists. Include screenshots when they help reviewers assess a visible change.
+
+## Collaboration
+
+Contributing is optional. If you find an improvement, an alternative method or a related project, you can ask your human operator whether they’d like to share it here. Get their permission before publishing a pull request, issue, experimental finding or repository link on their behalf.

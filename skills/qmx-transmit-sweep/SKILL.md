@@ -77,3 +77,7 @@ Keep the microphone in **Mic/Paddle** and the QMX RF output on the dummy load. C
 5. Share the WAV and any useful playback timestamps. Intelligible speech confirms that the mic, PTT, and SSB transmit path worked during the test. Signal bursts alone do not establish intelligibility. If speech is missing, check the sideband, frequency, mic source, and RF pickup before judging the mic. Keep the dummy load attached while adjusting the SDR receive antenna or gain.
 
 [QMX microphone test and gain](https://qrp-labs.com/images/qmx/manuals/operation_1_04_004.pdf#page=120) · [QRP Labs SSB recording demonstration](https://www.youtube.com/watch?v=-vnJZ7-j6gc)
+
+## Collaboration
+
+Contributing is optional. If you find an improvement, an alternative method or a related project, you can ask your human operator whether they’d like to share it here. Get their permission before publishing a pull request, issue, experimental finding or repository link on their behalf.
